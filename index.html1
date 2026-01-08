@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RG Shefat Business</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    max-width: 500px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+}
+h1 {
+    text-align: center;
+}
+input, button {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
+button {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+.payment {
+    background: #f0f8ff;
+    padding: 10px;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+.note {
+    font-size: 13px;
+    color: #555;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Business Registration</h1>
+
+    <p>Registration Fee: <strong>500 BDT</strong></p>
+
+    <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="tel" placeholder="Mobile Number" required>
+        <input type="text" placeholder="Transaction ID" required>
+        <button type="submit">Submit</button>
+    </form>
+
+    <div class="payment">
+        <h3>Payment Method</h3>
+        <p>bKash: 01XXXXXXXX (Send Money)</p>
+        <p>Nagad: 01XXXXXXXX</p>
+        <p>Rocket: 01XXXXXXXX</p>
+    </div>
+
+    <p class="note">
+        Payment করার পর Transaction ID দিয়ে Submit করুন।  
+        Verification এর পর আপনাকে contact করা হবে।
+    </p>
+</div>
+
+</body>
+</html>
